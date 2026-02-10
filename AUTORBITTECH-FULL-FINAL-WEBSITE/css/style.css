@@ -1,0 +1,62 @@
+
+body{margin:0;font-family:Inter,Arial;background:#020617;color:#fff}
+#particles{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1}
+
+/* NAV */
+.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 50px;
+background:rgba(0,0,0,.45);backdrop-filter:blur(22px)}
+.brand{font-size:28px;font-weight:900}
+.brand span{color:#4fd1ff}
+nav a{color:#fff;margin:0 18px;text-decoration:none}
+
+/* HERO */
+.hero{text-align:center;padding:180px 20px}
+.hero h1{font-size:68px}
+.hero-buttons{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+
+/* BUTTONS – PREMIUM TEXTURE */
+.btn,.cta,.btn-glow{
+position:relative;padding:16px 34px;border-radius:50px;font-weight:800;
+text-decoration:none;color:#000;
+background:linear-gradient(135deg,#7cf9ff,#4fd1ff);
+box-shadow:inset 0 1px 0 rgba(255,255,255,.6),
+0 10px 25px rgba(79,209,255,.35);
+transition:.35s;overflow:hidden;border:none;cursor:pointer
+}
+.btn::before,.cta::before,.btn-glow::before{
+content:"";position:absolute;top:0;left:-75%;width:50%;height:100%;
+background:linear-gradient(120deg,transparent,rgba(255,255,255,.6),transparent);
+transform:skewX(-20deg)
+}
+.btn:hover,.cta:hover,.btn-glow:hover{
+transform:translateY(-3px) scale(1.03);
+box-shadow:inset 0 1px 0 rgba(255,255,255,.7),
+0 18px 40px rgba(79,209,255,.6)
+}
+.btn:hover::before,.cta:hover::before,.btn-glow:hover::before{
+animation:shine .8s linear
+}
+@keyframes shine{from{left:-75%}to{left:125%}}
+
+.btn-outline{
+padding:14px 30px;border-radius:50px;border:2px solid #4fd1ff;
+color:#4fd1ff;background:rgba(79,209,255,.08);
+font-weight:700;text-decoration:none
+}
+.btn-outline:hover{
+background:linear-gradient(135deg,#7cf9ff,#4fd1ff);
+color:#000;box-shadow:0 15px 35px rgba(79,209,255,.45)
+}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;padding:80px}
+.card{background:rgba(255,255,255,.08);backdrop-filter:blur(30px);
+border-radius:26px;padding:30px;
+box-shadow:0 0 60px rgba(79,209,255,.25)}
+.card-buttons{display:flex;gap:10px;margin-top:10px}
+.price{color:#4fd1ff;font-size:18px}
+
+/* PAGE */
+.page{max-width:1100px;margin:auto;padding:100px}
+footer{text-align:center;padding:30px;opacity:.7}
